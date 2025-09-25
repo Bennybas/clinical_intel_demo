@@ -1,0 +1,587 @@
+[
+    {
+      "no_of_days": 2,
+      "site_count": 1,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 6,
+      "site_count": 2,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 6,
+      "site_count": 4,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 10,
+      "site_count": 2,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 11,
+      "site_count": 2,
+      "nct_id": "RECHARGE 1"
+    },
+    {
+      "no_of_days": 14,
+      "site_count": 4,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 24,
+      "site_count": 4,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 29,
+      "site_count": 11,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 35,
+      "site_count": 5,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 36,
+      "site_count": 7,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 52,
+      "site_count": 6,
+      "nct_id": "RECHARGE 1"
+    },
+    {
+      "no_of_days": 49,
+      "site_count": 7,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 56,
+      "site_count": 10,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 80,
+      "site_count": 18,
+      "nct_id": "RECHARGE 1"
+    },
+    {
+      "no_of_days": 80,
+      "site_count": 6,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 100,
+      "site_count": 32,
+      "nct_id": "RECHARGE 1"
+    },
+    {
+      "no_of_days": 119,
+      "site_count": 5,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 120,
+      "site_count": 5,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 130,
+      "site_count": 49,
+      "nct_id": "RECHARGE 1"
+    },
+    {
+      "no_of_days": 131,
+      "site_count": 6,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 132,
+      "site_count": 6,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 134,
+      "site_count": 7,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 140,
+      "site_count": 16,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 141,
+      "site_count": 66,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 160,
+      "site_count": 113,
+      "nct_id": "RECHARGE 1"
+    },
+    {
+      "no_of_days": 149,
+      "site_count": 12,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 150,
+      "site_count": 22,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 162,
+      "site_count": 18,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 164,
+      "site_count": 24,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 169,
+      "site_count": 16,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 176,
+      "site_count": 19,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 179,
+      "site_count": 27,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 191,
+      "site_count": 23,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 192,
+      "site_count": 37,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 204,
+      "site_count": 28,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 206,
+      "site_count": 48,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 218,
+      "site_count": 31,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 221,
+      "site_count": 60,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 231,
+      "site_count": 35,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 234,
+      "site_count": 66,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 246,
+      "site_count": 40,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 248,
+      "site_count": 70,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 262,
+      "site_count": 75,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 274,
+      "site_count": 33,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 274,
+      "site_count": 49,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 276,
+      "site_count": 84,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 282,
+      "site_count": 29,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 288,
+      "site_count": 54,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 290,
+      "site_count": 87,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 302,
+      "site_count": 58,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 303,
+      "site_count": 33,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 304,
+      "site_count": 88,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 308,
+      "site_count": 31,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 316,
+      "site_count": 59,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 332,
+      "site_count": 90,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 344,
+      "site_count": 65,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 345,
+      "site_count": 113,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 346,
+      "site_count": 91,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 358,
+      "site_count": 67,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 359,
+      "site_count": 36,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 359,
+      "site_count": 38,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 360,
+      "site_count": 92,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 379,
+      "site_count": 116,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 386,
+      "site_count": 73,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 388,
+      "site_count": 94,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 400,
+      "site_count": 77,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 402,
+      "site_count": 95,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 410,
+      "site_count": 117,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 414,
+      "site_count": 81,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 415,
+      "site_count": 45,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 415,
+      "site_count": 39,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 416,
+      "site_count": 97,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 428,
+      "site_count": 82,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 430,
+      "site_count": 98,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 437,
+      "site_count": 40,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 437,
+      "site_count": 46,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 438,
+      "site_count": 117,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 442,
+      "site_count": 83,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 456,
+      "site_count": 85,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 458,
+      "site_count": 100,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 471,
+      "site_count": 87,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 486,
+      "site_count": 100,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 499,
+      "site_count": 42,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 499,
+      "site_count": 49,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 500,
+      "site_count": 101,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 512,
+      "site_count": 88,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 514,
+      "site_count": 101,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 525,
+      "site_count": 117,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 526,
+      "site_count": 89,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 528,
+      "site_count": 101,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 540,
+      "site_count": 90,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 542,
+      "site_count": 91,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 554,
+      "site_count": 93,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 563,
+      "site_count": 47,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 563,
+      "site_count": 49,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 582,
+      "site_count": 117,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 582,
+      "site_count": 95,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 598,
+      "site_count": 91,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 628,
+      "site_count": 96,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 638,
+      "site_count": 49,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 638,
+      "site_count": 62,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 654,
+      "site_count": 118,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 664,
+      "site_count": 65,
+      "nct_id": "PIONEER II"
+    },
+    {
+      "no_of_days": 722,
+      "site_count": 87,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 729,
+      "site_count": 49,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 732,
+      "site_count": 118,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 794,
+      "site_count": 91,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 795,
+      "site_count": 118,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 796,
+      "site_count": 49,
+      "nct_id": "PIONEER I"
+    },
+    {
+      "no_of_days": 806,
+      "site_count": 87,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 809,
+      "site_count": 118,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 813,
+      "site_count": 91,
+      "nct_id": "BE HEARD II"
+    },
+    {
+      "no_of_days": 827,
+      "site_count": 118,
+      "nct_id": "SUNRISE"
+    },
+    {
+      "no_of_days": 829,
+      "site_count": 118,
+      "nct_id": "SUNRISE"
+    },
+    
+    {
+      "no_of_days": 890,
+      "site_count": 88,
+      "nct_id": "BE HEARD I"
+    },
+    {
+      "no_of_days": 904,
+      "site_count": 91,
+      "nct_id": "BE HEARD II"
+    }
+    
+   
+   
+    
+  ]
